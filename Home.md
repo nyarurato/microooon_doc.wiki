@@ -1,7 +1,7 @@
 ## 手順
 
-1. 組み立て
-2. ファームウェアの書き込み
+1. [組み立て](https://github.com/nyarurato/microooon_doc/wiki/%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E6%96%B9)
+2. [ファームウェアの書き込み](https://github.com/nyarurato/microooon_doc/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF)
 3. 動作確認
 
 （オプション）ケースの3Dプリント・組み立て
