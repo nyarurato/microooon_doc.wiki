@@ -1,4 +1,4 @@
-# Microooon
+# 小型自作キーボード Microooon
 ![keyboard](https://raw.githubusercontent.com/nyarurato/microooon_doc/main/images/keyboard.jpg)
 
 表面実装のスイッチを使った小型の自作キーボードです。
