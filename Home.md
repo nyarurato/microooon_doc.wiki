@@ -1,3 +1,9 @@
+# Microooon
+![keyboard](https://raw.githubusercontent.com/nyarurato/microooon_doc/main/images/keyboard.jpg)
+
+表面実装のスイッチを使った小型の自作キーボードです。
+スマホ等の小型デバイスと組み合わせて使えるようになることを目指しています。
+
 ## 手順
 
 1. [組み立て](https://github.com/nyarurato/microooon_doc/wiki/%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E6%96%B9)
@@ -5,3 +11,6 @@
 3. [動作確認](https://github.com/nyarurato/microooon_doc/wiki/%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
 
 （オプション）ケースの3Dプリント・組み立て
+
+## 記録
+2022/08/14　コミケ100にてMicroooon v1.0を頒布
