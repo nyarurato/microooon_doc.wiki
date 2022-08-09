@@ -4,6 +4,9 @@
 表面実装のスイッチを使った小型の自作キーボードです。
 スマホ等の小型デバイスと組み合わせて使えるようになることを目指しています。
 
+現在は製作者のboothにて取り扱っています。
+https://nyarurato.booth.pm/
+
 ## 使うまでの手順
 
 1. [組み立て](https://github.com/nyarurato/microooon_doc/wiki/%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E6%96%B9)
