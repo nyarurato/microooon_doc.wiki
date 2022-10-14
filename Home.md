@@ -14,6 +14,7 @@ https://nyarurato.booth.pm/
 3. [動作確認](https://github.com/nyarurato/microooon_doc/wiki/%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
 
 （オプション）ケースの3Dプリント・組み立て
+[Q&A](https://github.com/nyarurato/microooon_doc/wiki/Q&A)
 
 ## 記録
 2022/08/14　コミケ100にてMicroooon v1.0を頒布
