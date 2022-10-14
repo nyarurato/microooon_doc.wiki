@@ -1,3 +1,7 @@
+## トラックボールモジュールからトラックボールが外れた
+トラックボールモジュールは接着剤でトラックボールをくっつけているだけなので、再度位置を合わせて接着すれば動作します。
+もしく[Blackberry Trackball Breakout](https://www.sparkfun.com/products/retired/9320)のクローン基板を手配して交換してください。
+
 ## トラックボールのスピードを変更したい
 現状のファームウェアでは変更できないのでソースコードを変更してビルドしてください。
 `keyboards/microooon/drivers/sensors/blackberry_trackball.c`がトラックボールの処理について書いてあるファイルです。
