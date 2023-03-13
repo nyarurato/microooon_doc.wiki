@@ -18,4 +18,4 @@ https://nyarurato.booth.pm/
 [Q&A](https://github.com/nyarurato/microooon_doc/wiki/Q&A)
 
 ## 記録
-2022/08/14　コミケ100にてMicroooon v1.0を頒布
+2022/08/14　コミケ100にてMicroooon v1.0を頒布（基板上表示 Micro Keyboard with Trackball v1.1）
